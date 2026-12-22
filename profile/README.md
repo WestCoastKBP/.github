@@ -5,20 +5,21 @@
   </picture>
 </p>
 
-# A construction project runs for months. A chat forgets by Friday.
+# You sleep. The work gets done.
 
-**KBP AI** is a private AI workspace in development at West Coast KBP for companies that build accessory dwelling units (ADUs), replace framing or siding across entire homes, and manage commercial construction.
+**KBP AI** is a platform where AI agents run the daily work of a construction company. They prepare it. You say yes.
 
-A city correction changes a ridge beam. The engineer’s plans are on revision C. The framing subcontractor’s bid, lumber order and crew schedule still point to B. The next payment depends on what gets built.
+It is in development. Our first customer is our own construction company, [Zion Endevours Home](https://zionendevours.com).
 
-**Which commitments need a new decision?** We’re building a system that traces a change back to the records behind it, prepares the next steps and keeps approvals tied to the exact version a person reviewed.
+[![Example: overnight, agents turn a website request into an estimate that waits for the owner.](https://raw.githubusercontent.com/WestCoastKBP/kbp-ai/main/assets/night.png)](https://github.com/WestCoastKBP/kbp-ai)
 
-[Explore KBP AI](https://github.com/WestCoastKBP/kbp-ai) · [Follow the illustrative ADU project](https://github.com/WestCoastKBP/kbp-ai/blob/main/docs/ADU.md)
+*Example of the workflow we are building. The company and the figures are fictional.*
 
-## What we use today
+- **One MCP gateway** for agents on OpenAI, Anthropic and Google models, with tools added through connectors.
+- **Graph memory** that keeps each fact with its source and its links.
+- **A phone agent** that answers live inbound calls at our own company.
+- **A person decides.** Prices, contracts and payments wait for approval.
 
-Our internal workspaces connect agents from three model families through a shared tool gateway. They retain source records, trace tool calls and use Google Drive and Sheets. Full drawing comparison and separate deployments for outside companies are planned.
+[See how it works](https://github.com/WestCoastKBP/kbp-ai) · [What works today](https://github.com/WestCoastKBP/kbp-ai/blob/main/docs/STATUS.md) · [Website](https://kbp-ai.com) · [Talk to us](mailto:hello@kbp-ai.com?subject=KBP%20AI)
 
-[Run the revision check](https://github.com/WestCoastKBP/kbp-ai#try-one-rule-locally) · [Read the pilot evidence](https://github.com/WestCoastKBP/kbp-ai/blob/main/docs/STATUS.md)
-
-KBP AI · Knowledge Becomes Progress
+West Coast KBP is a small team in Sacramento, California.
